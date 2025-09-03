@@ -1,0 +1,12 @@
+<div class="container mt-4">
+  <h2 class="mb-3">Teacher List</h2>
+
+  <ul class="list-group shadow-sm">
+    <li *ngFor="let teacher of teachers" class="list-group-item d-flex justify-content-between align-items-center">
+      <span>
+        <strong>{{ teacher.name }}</strong> — {{ teacher.subject }}
+      </span>
+      <span class="badge bg-success rounded-pill">{{ teacher.experience }} yrs</span>
+    </li>
+  </ul>
+</div>

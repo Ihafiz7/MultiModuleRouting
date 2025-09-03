@@ -1,0 +1,42 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container-fluid">
+        <!-- Brand -->
+        <a class="navbar-brand fw-bold" href="#">Stud</a>
+
+        <!-- Navbar Links -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <!-- Active Link -->
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" routerLink="/home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                <li><a class="nav-link active" routerLink="/students/list">Students List</a></li>
+
+                <li><a class="nav-link active" routerLink="/students/details">Students Details</a></li>
+
+                <!-- Dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Teachers
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" routerLink="/teachers">Teachers</a></li>
+                        <li><a class="dropdown-item" routerLink="/teachers/list">Teachers List</a></li>
+                        <li><a class="dropdown-item" routerLink="/teachers/details">Teachers Details</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+            <!-- Right side (search + button) -->
+            <form class="d-flex me-3" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                <button class="btn btn-outline-light" type="submit">Search</button>
+            </form>
+
+            <a class="btn btn-primary" routerLink="/login">Login</a>
+        </div>
+    </div>
+</nav>
